@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Andrew Lee's Mach Sun aeroshell case study, covering CAD geometry, composite material calculations, manufacturing concepts and engineering leadership.">
+<title>Mach Sun Aeroshell | Andrew Lee</title>
+<link rel="stylesheet" href="styles.css"><script src="project.js" defer></script>
+</head>
+<body class="case-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap nav-wrap">
+<a class="brand" href="index.html"><span class="monogram">AL</span><span>Andrew Lee<span class="brand-sub">Mechanical engineering</span></span></a>
+<button class="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+<nav id="nav" aria-label="Project navigation"><a href="index.html#projects">All projects</a><a href="#geometry">CAD</a><a href="#composites">Composites</a><a href="#manufacturing">Manufacturing</a><a href="index.html#contact" class="nav-contact">Contact</a></nav>
+</div></header>
+<main id="main">
+<section class="case-intro">
+<div class="wrap">
+<a class="return-link" href="index.html#projects">All engineering projects</a>
+<div class="case-hero-grid">
+<div class="case-hero-copy"><p class="eyebrow">Solar Devils @ Arizona State University</p><h1>Mach Sun<br><span>Aeroshell Development</span></h1><p class="large-copy">Leading the design of a lightweight composite aeroshell from CAD geometry and material calculations through tooling and assembly planning.</p>
+<div class="tags"><span>SOLIDWORKS</span><span>Composite structures</span><span>Design for manufacturing</span></div><p class="status"><i></i> In development · Preliminary engineering</p></div>
+<figure class="engineering-image case-hero-media"><a href="assets/mach-sun/cad-isometric.webp" target="_blank" rel="noopener"><img src="assets/mach-sun/cad-isometric.webp" alt="Isometric view of the Mach Sun CAD aeroshell with central canopy and body"></a><figcaption>Current design render supplied by Andrew Lee.</figcaption></figure>
+</div>
+<div class="case-facts"><div><span>MY ROLE</span><strong>Lead Aeroshell Engineer</strong></div><div><span>TEAM</span><strong>6 engineering members</strong></div><div><span>DESIGN STATUS</span><strong>In development</strong></div><div><span>ANALYSIS STATUS</span><strong>No current CFD results</strong></div></div>
+</div>
+</section>
+<section class="section case-section" id="objectives"><div class="wrap case-two-col"><div><p class="eyebrow">Engineering objective</p><h2>Design for performance.<br>Build for reality.</h2><p class="large-copy">The aeroshell must balance aerodynamic form, mechanical packaging, occupant access, structural continuity, material mass, and the practical limitations of composite manufacturing.</p></div><div class="case-panel"><h3>My responsibilities</h3><ul><li>Lead the six-member aeroshell team and coordinate design tasks and timelines.</li><li>Develop and iterate the outer body, canopy, and top deck geometry in SOLIDWORKS.</li><li>Coordinate shell interfaces with vehicle subsystems and evaluate access for assembly and service.</li><li>Develop preliminary composite material and mass estimates and plan tooling and assembly approaches.</li></ul></div></div></section>
+<section class="section alternate case-section" id="geometry"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow">CAD development</p><h2>Geometry & integration</h2></div><p>Multiple views of the current design reveal the aeroshell shape, internal packaging references, and proposed part segmentation.</p></div>
+<div class="cad-gallery">
+<figure class="engineering-image"><a href="assets/mach-sun/cad-integration.webp" target="_blank" rel="noopener"><img src="assets/mach-sun/cad-integration.webp" alt="Three-quarter CAD view with internal chassis reference geometry" loading="lazy"></a><figcaption><strong>Integration view</strong><span>Outer shell shown over internal vehicle layout references.</span></figcaption></figure>
+<figure class="engineering-image"><a href="assets/mach-sun/cad-profile.webp" target="_blank" rel="noopener"><img src="assets/mach-sun/cad-profile.webp" alt="Side profile of aeroshell with internal layout reference lines" loading="lazy"></a><figcaption><strong>Side profile</strong><span>Body proportions, canopy shape, and packaging context.</span></figcaption></figure>
+<figure class="engineering-image cad-wide"><a href="assets/mach-sun/cad-exploded.webp" target="_blank" rel="noopener"><img src="assets/mach-sun/cad-exploded.webp" alt="Exploded CAD view of canopy, deck, main body and removable lower shell pieces" loading="lazy"></a><figcaption><strong>Exploded assembly concept</strong><span>Canopy, top deck, main body, and separate lower access pieces. Segmentation and assembly interfaces remain under development.</span></figcaption></figure>
+</div></div></section>
+<section class="section case-section" id="composites"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow">Composite engineering</p><h2>Preliminary material<br>and mass model</h2></div><p>CAD-derived one-sided areas and assumed E-glass, epoxy, and PVC foam properties form the basis of the preliminary calculations.</p></div>
+<div class="case-facts mass-facts"><div><span>THEORETICAL SHELL MASS</span><strong>54.86 lb</strong></div><div><span>THEORETICAL MIXED EPOXY</span><strong>2.23 gal</strong></div><div><span>THEORETICAL FIBERGLASS</span><strong>104.0 yd²</strong></div></div>
+<div class="estimation-grid">
+<div class="case-panel"><h3>Layup assumptions</h3><div class="table-scroll"><table class="engineering-table"><thead><tr><th>Part</th><th>Area (in²)</th><th>E-glass plies</th><th>Core (in)</th><th>Mass (lb)</th></tr></thead><tbody><tr><td>Canopy</td><td>2,728.46</td><td>4</td><td>None</td><td>3.32</td></tr><tr><td>Body</td><td>13,283.41</td><td>3 + 3</td><td>0.197</td><td>31.82</td></tr><tr><td>Cover / top</td><td>11,040.94</td><td>2 + 2</td><td>0.197</td><td>19.72</td></tr><tr class="total"><td>Total</td><td>27,052.81</td><td></td><td></td><td>54.86</td></tr></tbody></table></div>
+<p class="technical-note">Canopy is modeled as solid laminate. Body and cover are modeled as fiberglass skins over PVC foam core.</p></div>
+<div class="case-panel"><h3>Estimated mass by section</h3><div class="mass-bars" aria-label="Canopy 3.32 pounds, body 31.82 pounds, cover 19.72 pounds.">
+<div><span>Body</span><strong>31.82 lb</strong><div class="track"><div style="width:58%"></div></div></div>
+<div><span>Cover / top</span><strong>19.72 lb</strong><div class="track"><div style="width:36%"></div></div></div>
+<div><span>Canopy</span><strong>3.32 lb</strong><div class="track"><div style="width:6.05%"></div></div></div>
+</div><p class="technical-note">Share of total theoretical mass. Body accounts for about 58%.</p></div>
+</div>
+<div class="case-panel assumptions-panel"><h3>Calculation basis</h3><p>Dry fiberglass mass = one-sided area × total ply count × dry cloth mass per area. Foam mass = area × core thickness × foam density. The estimate assumes a 1:1 dry E-glass to mixed epoxy mass ratio.</p><p class="technical-note">Source: Aero Preliminary Geometric and Mass Calculations (supplied project document). These are theoretical material estimates, not measured mass, final laminate specifications, or validated structural performance. Manufacturing losses, finishing, joints, and test material require additional allowances.</p></div>
+</div></section>
+<section class="section alternate case-section" id="manufacturing"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow">Manufacturing development</p><h2>Tooling, joints & assembly</h2></div><p>Developing a practical manufacturing approach for the full-scale aeroshell, including segmented tooling and composite joining.</p></div>
+<div class="cad-gallery sketch-gallery">
+<figure class="engineering-image"><a href="assets/mach-sun/segmentation-concept.webp" target="_blank" rel="noopener"><img src="assets/mach-sun/segmentation-concept.webp" alt="Whiteboard sketch showing three proposed foam mold plug sections" loading="lazy"></a><figcaption><strong>Tooling segmentation concept</strong><span>Initial three-section foam plug planning to accommodate large-scale fabrication constraints.</span></figcaption></figure>
+<figure class="engineering-image"><a href="assets/mach-sun/joint-concept.webp" target="_blank" rel="noopener"><img src="assets/mach-sun/joint-concept.webp" alt="Whiteboard diagram showing foam-core panels joined by fiberglass splice layers" loading="lazy"></a><figcaption><strong>Composite splice concept</strong><span>Early concept for bridging sandwich panel interfaces with additional fiberglass. Joint design and strength still require validation.</span></figcaption></figure>
+</div></div></section>
+<section class="section case-section" id="fabrication"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow">Hands-on experience</p><h2>From workshop to vehicle</h2></div><p>Photos from Solar Devils fabrication and team activities. These document practical experience, not completion of the current CAD redesign.</p></div>
+<div class="photo-gallery">
+<figure class="engineering-image photo-tall"><a href="assets/mach-sun/wet-layup.webp" target="_blank" rel="noopener"><img src="assets/mach-sun/wet-layup.webp" alt="Team working together on a large composite panel mold" loading="lazy"></a><figcaption><strong>Composite fabrication</strong><span>Team working on a full-scale panel.</span></figcaption></figure>
+<figure class="engineering-image"><a href="assets/mach-sun/cnc-tooling.webp" target="_blank" rel="noopener"><img src="assets/mach-sun/cnc-tooling.webp" alt="CNC router and toolpath workstation" loading="lazy"></a><figcaption><strong>Tooling workflow</strong><span>CNC machining setup and toolpath controls.</span></figcaption></figure>
+<figure class="engineering-image"><a href="assets/mach-sun/composite-work.webp" target="_blank" rel="noopener"><img src="assets/mach-sun/composite-work.webp" alt="Team member wearing protective equipment while working on a composite part outdoors" loading="lazy"></a><figcaption><strong>Composite work</strong><span>Hands-on work with protective equipment.</span></figcaption></figure>
+<figure class="engineering-image"><a href="assets/mach-sun/vehicle-workshop.webp" target="_blank" rel="noopener"><img src="assets/mach-sun/vehicle-workshop.webp" alt="Solar Devils vehicle shell in the team workshop" loading="lazy"></a><figcaption><strong>Vehicle assembly experience</strong><span>Team vehicle body in the workshop.</span></figcaption></figure>
+<figure class="engineering-image photo-tall"><a href="assets/mach-sun/team-vehicle-event.webp" target="_blank" rel="noopener"><img src="assets/mach-sun/team-vehicle-event.webp" alt="Andrew seated inside the Solar Devils vehicle at a team event" loading="lazy"></a><figcaption><strong>Team outreach</strong><span>Andrew with the Solar Devils solar car at an event.</span></figcaption></figure>
+</div></div></section>
+<section class="section alternate case-section" id="validation"><div class="wrap case-two-col"><div><p class="eyebrow">Next steps</p><h2>Analysis & validation</h2><p class="large-copy">CFD is currently in development using ANSYS Fluent. No current CFD results are available.</p><p>Mesh quality, convergence, and aerodynamic performance metrics will be added when verified. Structural tests, measured weight, and manufacturing validation are also needed before presenting final performance claims.</p></div><div class="case-panel"><h3>Remaining work</h3><ul><li>Complete and verify CFD setup and mesh.</li><li>Validate laminate configuration and joint design.</li><li>Refine tooling and assembly plans.</li><li>Document measured outcomes after fabrication and testing.</li></ul><a class="text-link" href="index.html#leadership">Explore my leadership experience</a></div></div></section>
+</main>
+<footer><div class="wrap footer-wrap"><span>© 2026 Andrew Lee</span><span>Mach Sun engineering case study</span><a href="index.html#projects">Return to portfolio</a></div></footer>
+</body></html>
